@@ -3,7 +3,7 @@
   "start_date": "2026-07-27",
   "starting_capital": 100000,
   "locked_at_utc": "2026-07-27T21:14:51+00:00",
-  "updated_at_utc": "2026-12-06T03:43:00+00:00",
+  "updated_at_utc": "2026-12-06T12:56:03+00:00",
   "coming_soon": 2,
   "countries": [
     {
@@ -11,10 +11,10 @@
       "name": "Saudi Arabia",
       "exchange": "Tadawul",
       "start_date": "2026-07-27",
-      "value_usd": 92742.3,
+      "value_usd": 92424.08,
       "cost_usd": 100000,
-      "gain_usd": -7257.7,
-      "return_pct": -7.26,
+      "gain_usd": -7575.92,
+      "return_pct": -7.58,
       "holdings": [
         {
           "bucket": "Tech",
@@ -23,11 +23,11 @@
           "currency": "SAR",
           "shares": 108.3678,
           "lock_price_usd": 184.5567,
-          "price_usd": 170.5302,
-          "value_usd": 18479.98,
+          "price_usd": 169.198,
+          "value_usd": 18335.6,
           "cost_usd": 20000.0,
-          "gain_usd": -1520.02,
-          "return_pct": -7.6
+          "gain_usd": -1664.4,
+          "return_pct": -8.32
         },
         {
           "bucket": "Boring",
@@ -36,11 +36,11 @@
           "currency": "SAR",
           "shares": 1677.2987,
           "lock_price_usd": 11.9239,
-          "price_usd": 10.9832,
-          "value_usd": 18422.13,
+          "price_usd": 11.0099,
+          "value_usd": 18466.82,
           "cost_usd": 20000.0,
-          "gain_usd": -1577.87,
-          "return_pct": -7.89
+          "gain_usd": -1533.18,
+          "return_pct": -7.67
         },
         {
           "bucket": "Commodity",
@@ -49,11 +49,11 @@
           "currency": "SAR",
           "shares": 2735.7147,
           "lock_price_usd": 7.3107,
-          "price_usd": 7.1889,
-          "value_usd": 19666.82,
+          "price_usd": 7.1676,
+          "value_usd": 19608.51,
           "cost_usd": 20000.0,
-          "gain_usd": -333.18,
-          "return_pct": -1.67
+          "gain_usd": -391.49,
+          "return_pct": -1.96
         },
         {
           "bucket": "Consumer",
@@ -62,11 +62,11 @@
           "currency": "SAR",
           "shares": 1576.8354,
           "lock_price_usd": 12.6836,
-          "price_usd": 11.5961,
-          "value_usd": 18285.07,
+          "price_usd": 11.4895,
+          "value_usd": 18117.01,
           "cost_usd": 20000.0,
-          "gain_usd": -1714.93,
-          "return_pct": -8.57
+          "gain_usd": -1882.99,
+          "return_pct": -9.41
         },
         {
           "bucket": "Banking",
@@ -75,11 +75,11 @@
           "currency": "SAR",
           "shares": 565.0123,
           "lock_price_usd": 17.6987,
-          "price_usd": 16.4535,
-          "value_usd": 9296.43,
+          "price_usd": 16.3336,
+          "value_usd": 9228.68,
           "cost_usd": 10000.0,
-          "gain_usd": -703.57,
-          "return_pct": -7.04
+          "gain_usd": -771.32,
+          "return_pct": -7.71
         },
         {
           "bucket": "Wildcard",
@@ -88,11 +88,11 @@
           "currency": "SAR",
           "shares": 189.1218,
           "lock_price_usd": 52.876,
-          "price_usd": 45.4303,
-          "value_usd": 8591.86,
+          "price_usd": 45.83,
+          "value_usd": 8667.45,
           "cost_usd": 10000.0,
-          "gain_usd": -1408.14,
-          "return_pct": -14.08
+          "gain_usd": -1332.55,
+          "return_pct": -13.33
         }
       ],
       "history": [
@@ -649,9 +649,15 @@
           "pre": false
         },
         {
-          "t": "2026-12-06T03:43:00+00:00",
-          "value_usd": 92742.3,
-          "return_pct": -7.26,
+          "t": "2026-12-06",
+          "value_usd": 95350.57,
+          "return_pct": -4.65,
+          "pre": false
+        },
+        {
+          "t": "2026-12-06T12:56:03+00:00",
+          "value_usd": 92424.08,
+          "return_pct": -7.58,
           "pre": false
         }
       ]
@@ -1287,7 +1293,7 @@
           "pre": false
         },
         {
-          "t": "2026-12-06T03:43:00+00:00",
+          "t": "2026-12-06T12:56:03+00:00",
           "value_usd": 87273.06,
           "return_pct": -12.73,
           "pre": false
