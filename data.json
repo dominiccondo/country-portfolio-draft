@@ -3,7 +3,7 @@
   "start_date": "2026-07-27",
   "starting_capital": 100000,
   "locked_at_utc": "2026-07-27T21:14:51+00:00",
-  "updated_at_utc": "2026-12-11T13:57:01+00:00",
+  "updated_at_utc": "2026-12-12T06:59:27+00:00",
   "coming_soon": 2,
   "countries": [
     {
@@ -679,7 +679,7 @@
           "pre": false
         },
         {
-          "t": "2026-12-11T13:57:01+00:00",
+          "t": "2026-12-12T06:59:27+00:00",
           "value_usd": 92162.96,
           "return_pct": -7.84,
           "pre": false
@@ -691,10 +691,10 @@
       "name": "Korea",
       "exchange": "KRX",
       "start_date": "2026-07-27",
-      "value_usd": 87256.63,
+      "value_usd": 87357.49,
       "cost_usd": 100000,
-      "gain_usd": -12743.37,
-      "return_pct": -12.74,
+      "gain_usd": -12642.51,
+      "return_pct": -12.64,
       "holdings": [
         {
           "bucket": "Tech",
@@ -703,11 +703,11 @@
           "currency": "KRW",
           "shares": 115.4165,
           "lock_price_usd": 173.2854,
-          "price_usd": 132.7317,
-          "value_usd": 15319.43,
+          "price_usd": 132.8851,
+          "value_usd": 15337.14,
           "cost_usd": 20000.0,
-          "gain_usd": -4680.57,
-          "return_pct": -23.4
+          "gain_usd": -4662.86,
+          "return_pct": -23.31
         },
         {
           "bucket": "Boring",
@@ -716,11 +716,11 @@
           "currency": "KRW",
           "shares": 809.8288,
           "lock_price_usd": 24.6966,
-          "price_usd": 19.9965,
-          "value_usd": 16193.76,
+          "price_usd": 20.0196,
+          "value_usd": 16212.48,
           "cost_usd": 20000.0,
-          "gain_usd": -3806.24,
-          "return_pct": -19.03
+          "gain_usd": -3787.52,
+          "return_pct": -18.94
         },
         {
           "bucket": "Commodity",
@@ -729,11 +729,11 @@
           "currency": "KRW",
           "shares": 28.4896,
           "lock_price_usd": 702.0105,
-          "price_usd": 724.4026,
-          "value_usd": 20637.94,
+          "price_usd": 725.2399,
+          "value_usd": 20661.8,
           "cost_usd": 20000.0,
-          "gain_usd": 637.94,
-          "return_pct": 3.19
+          "gain_usd": 661.8,
+          "return_pct": 3.31
         },
         {
           "bucket": "Consumer",
@@ -742,11 +742,11 @@
           "currency": "KRW",
           "shares": 130.2924,
           "lock_price_usd": 153.5008,
-          "price_usd": 132.8071,
-          "value_usd": 17303.77,
+          "price_usd": 132.9606,
+          "value_usd": 17323.77,
           "cost_usd": 20000.0,
-          "gain_usd": -2696.23,
-          "return_pct": -13.48
+          "gain_usd": -2676.23,
+          "return_pct": -13.38
         },
         {
           "bucket": "Banking",
@@ -755,11 +755,11 @@
           "currency": "KRW",
           "shares": 84.9241,
           "lock_price_usd": 117.7522,
-          "price_usd": 108.2076,
-          "value_usd": 9189.44,
+          "price_usd": 108.3327,
+          "value_usd": 9200.06,
           "cost_usd": 10000.0,
-          "gain_usd": -810.56,
-          "return_pct": -8.11
+          "gain_usd": -799.94,
+          "return_pct": -8.0
         },
         {
           "bucket": "Wildcard",
@@ -768,11 +768,11 @@
           "currency": "KRW",
           "shares": 16.3047,
           "lock_price_usd": 613.3211,
-          "price_usd": 528.2102,
-          "value_usd": 8612.29,
+          "price_usd": 528.8207,
+          "value_usd": 8622.25,
           "cost_usd": 10000.0,
-          "gain_usd": -1387.71,
-          "return_pct": -13.88
+          "gain_usd": -1377.75,
+          "return_pct": -13.78
         }
       ],
       "history": [
@@ -1342,14 +1342,14 @@
         },
         {
           "t": "2026-12-11",
-          "value_usd": 87256.63,
-          "return_pct": -12.74,
+          "value_usd": 87211.88,
+          "return_pct": -12.79,
           "pre": false
         },
         {
-          "t": "2026-12-11T13:57:01+00:00",
-          "value_usd": 87256.63,
-          "return_pct": -12.74,
+          "t": "2026-12-12T06:59:27+00:00",
+          "value_usd": 87357.49,
+          "return_pct": -12.64,
           "pre": false
         }
       ]
