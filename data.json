@@ -3,7 +3,7 @@
   "start_date": "2026-07-27",
   "starting_capital": 100000,
   "locked_at_utc": "2026-07-27T21:14:51+00:00",
-  "updated_at_utc": "2026-12-21T12:40:06+00:00",
+  "updated_at_utc": "2026-12-21T21:28:34+00:00",
   "coming_soon": 2,
   "countries": [
     {
@@ -11,9 +11,9 @@
       "name": "Saudi Arabia",
       "exchange": "Tadawul",
       "start_date": "2026-07-27",
-      "value_usd": 90602.76,
+      "value_usd": 90595.52,
       "cost_usd": 100000,
-      "gain_usd": -9397.24,
+      "gain_usd": -9404.48,
       "return_pct": -9.4,
       "holdings": [
         {
@@ -23,10 +23,10 @@
           "currency": "SAR",
           "shares": 108.3678,
           "lock_price_usd": 184.5567,
-          "price_usd": 172.2345,
-          "value_usd": 18664.67,
+          "price_usd": 172.2207,
+          "value_usd": 18663.18,
           "cost_usd": 20000.0,
-          "gain_usd": -1335.33,
+          "gain_usd": -1336.82,
           "return_pct": -6.68
         },
         {
@@ -36,10 +36,10 @@
           "currency": "SAR",
           "shares": 1677.2987,
           "lock_price_usd": 11.9239,
-          "price_usd": 10.8833,
-          "value_usd": 18254.55,
+          "price_usd": 10.8824,
+          "value_usd": 18253.09,
           "cost_usd": 20000.0,
-          "gain_usd": -1745.45,
+          "gain_usd": -1746.91,
           "return_pct": -8.73
         },
         {
@@ -49,11 +49,11 @@
           "currency": "SAR",
           "shares": 2735.7147,
           "lock_price_usd": 7.3107,
-          "price_usd": 6.996,
-          "value_usd": 19139.13,
+          "price_usd": 6.9955,
+          "value_usd": 19137.6,
           "cost_usd": 20000.0,
-          "gain_usd": -860.87,
-          "return_pct": -4.3
+          "gain_usd": -862.4,
+          "return_pct": -4.31
         },
         {
           "bucket": "Consumer",
@@ -62,11 +62,11 @@
           "currency": "SAR",
           "shares": 1576.8354,
           "lock_price_usd": 12.6836,
-          "price_usd": 10.83,
-          "value_usd": 17077.09,
+          "price_usd": 10.8291,
+          "value_usd": 17075.73,
           "cost_usd": 20000.0,
-          "gain_usd": -2922.91,
-          "return_pct": -14.61
+          "gain_usd": -2924.27,
+          "return_pct": -14.62
         },
         {
           "bucket": "Banking",
@@ -75,10 +75,10 @@
           "currency": "SAR",
           "shares": 565.0123,
           "lock_price_usd": 17.6987,
-          "price_usd": 15.7437,
-          "value_usd": 8895.4,
+          "price_usd": 15.7425,
+          "value_usd": 8894.69,
           "cost_usd": 10000.0,
-          "gain_usd": -1104.6,
+          "gain_usd": -1105.31,
           "return_pct": -11.05
         },
         {
@@ -88,11 +88,11 @@
           "currency": "SAR",
           "shares": 189.1218,
           "lock_price_usd": 52.876,
-          "price_usd": 45.3249,
-          "value_usd": 8571.92,
+          "price_usd": 45.3212,
+          "value_usd": 8571.23,
           "cost_usd": 10000.0,
-          "gain_usd": -1428.08,
-          "return_pct": -14.28
+          "gain_usd": -1428.77,
+          "return_pct": -14.29
         }
       ],
       "history": [
@@ -715,14 +715,8 @@
           "pre": false
         },
         {
-          "t": "2026-12-21",
-          "value_usd": 90602.76,
-          "return_pct": -9.4,
-          "pre": false
-        },
-        {
-          "t": "2026-12-21T12:40:06+00:00",
-          "value_usd": 90602.76,
+          "t": "2026-12-21T21:28:34+00:00",
+          "value_usd": 90595.52,
           "return_pct": -9.4,
           "pre": false
         }
@@ -733,10 +727,10 @@
       "name": "Korea",
       "exchange": "KRX",
       "start_date": "2026-07-27",
-      "value_usd": 87483.38,
+      "value_usd": 87504.37,
       "cost_usd": 100000,
-      "gain_usd": -12516.62,
-      "return_pct": -12.52,
+      "gain_usd": -12495.63,
+      "return_pct": -12.5,
       "holdings": [
         {
           "bucket": "Tech",
@@ -745,11 +739,11 @@
           "currency": "KRW",
           "shares": 115.4165,
           "lock_price_usd": 173.2854,
-          "price_usd": 139.1576,
-          "value_usd": 16061.08,
+          "price_usd": 139.191,
+          "value_usd": 16064.94,
           "cost_usd": 20000.0,
-          "gain_usd": -3938.92,
-          "return_pct": -19.69
+          "gain_usd": -3935.06,
+          "return_pct": -19.68
         },
         {
           "bucket": "Boring",
@@ -758,11 +752,11 @@
           "currency": "KRW",
           "shares": 809.8288,
           "lock_price_usd": 24.6966,
-          "price_usd": 20.3563,
-          "value_usd": 16485.11,
+          "price_usd": 20.3612,
+          "value_usd": 16489.07,
           "cost_usd": 20000.0,
-          "gain_usd": -3514.89,
-          "return_pct": -17.57
+          "gain_usd": -3510.93,
+          "return_pct": -17.55
         },
         {
           "bucket": "Commodity",
@@ -771,11 +765,11 @@
           "currency": "KRW",
           "shares": 28.4896,
           "lock_price_usd": 702.0105,
-          "price_usd": 731.7768,
-          "value_usd": 20848.03,
+          "price_usd": 731.9524,
+          "value_usd": 20853.03,
           "cost_usd": 20000.0,
-          "gain_usd": 848.03,
-          "return_pct": 4.24
+          "gain_usd": 853.03,
+          "return_pct": 4.27
         },
         {
           "bucket": "Consumer",
@@ -784,11 +778,11 @@
           "currency": "KRW",
           "shares": 130.2924,
           "lock_price_usd": 153.5008,
-          "price_usd": 127.5361,
-          "value_usd": 16616.99,
+          "price_usd": 127.5667,
+          "value_usd": 16620.98,
           "cost_usd": 20000.0,
-          "gain_usd": -3383.01,
-          "return_pct": -16.92
+          "gain_usd": -3379.02,
+          "return_pct": -16.9
         },
         {
           "bucket": "Banking",
@@ -797,11 +791,11 @@
           "currency": "KRW",
           "shares": 84.9241,
           "lock_price_usd": 117.7522,
-          "price_usd": 105.1179,
-          "value_usd": 8927.05,
+          "price_usd": 105.1432,
+          "value_usd": 8929.19,
           "cost_usd": 10000.0,
-          "gain_usd": -1072.95,
-          "return_pct": -10.73
+          "gain_usd": -1070.81,
+          "return_pct": -10.71
         },
         {
           "bucket": "Wildcard",
@@ -810,11 +804,11 @@
           "currency": "KRW",
           "shares": 16.3047,
           "lock_price_usd": 613.3211,
-          "price_usd": 524.0902,
-          "value_usd": 8545.12,
+          "price_usd": 524.2159,
+          "value_usd": 8547.17,
           "cost_usd": 10000.0,
-          "gain_usd": -1454.88,
-          "return_pct": -14.55
+          "gain_usd": -1452.83,
+          "return_pct": -14.53
         }
       ],
       "history": [
@@ -1419,15 +1413,9 @@
           "pre": false
         },
         {
-          "t": "2026-12-21",
-          "value_usd": 87483.38,
-          "return_pct": -12.52,
-          "pre": false
-        },
-        {
-          "t": "2026-12-21T12:40:06+00:00",
-          "value_usd": 87483.38,
-          "return_pct": -12.52,
+          "t": "2026-12-21T21:28:34+00:00",
+          "value_usd": 87504.37,
+          "return_pct": -12.5,
           "pre": false
         }
       ]
