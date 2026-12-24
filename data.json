@@ -3,734 +3,18 @@
   "start_date": "2026-07-27",
   "starting_capital": 100000,
   "locked_at_utc": "2026-07-27T21:14:51+00:00",
-  "updated_at_utc": "2026-12-23T23:58:17+00:00",
+  "updated_at_utc": "2026-12-24T05:50:53+00:00",
   "coming_soon": 2,
   "countries": [
-    {
-      "code": "KR",
-      "name": "Korea",
-      "exchange": "KRX",
-      "start_date": "2026-07-27",
-      "value_usd": 90244.52,
-      "cost_usd": 100000,
-      "gain_usd": -9755.48,
-      "return_pct": -9.76,
-      "holdings": [
-        {
-          "bucket": "Tech",
-          "company": "Samsung Electronics",
-          "ticker": "005930.KS",
-          "currency": "KRW",
-          "shares": 115.4165,
-          "lock_price_usd": 173.2854,
-          "price_usd": 135.215,
-          "value_usd": 15606.04,
-          "cost_usd": 20000.0,
-          "gain_usd": -4393.96,
-          "return_pct": -21.97
-        },
-        {
-          "bucket": "Boring",
-          "company": "Korea Electric (KEPCO)",
-          "ticker": "015760.KS",
-          "currency": "KRW",
-          "shares": 809.8288,
-          "lock_price_usd": 24.6966,
-          "price_usd": 20.3047,
-          "value_usd": 16443.32,
-          "cost_usd": 20000.0,
-          "gain_usd": -3556.68,
-          "return_pct": -17.78
-        },
-        {
-          "bucket": "Commodity",
-          "company": "Korea Zinc",
-          "ticker": "010130.KS",
-          "currency": "KRW",
-          "shares": 28.4896,
-          "lock_price_usd": 702.0105,
-          "price_usd": 800.2214,
-          "value_usd": 22797.99,
-          "cost_usd": 20000.0,
-          "gain_usd": 2797.99,
-          "return_pct": 13.99
-        },
-        {
-          "bucket": "Consumer",
-          "company": "HYBE",
-          "ticker": "352820.KS",
-          "currency": "KRW",
-          "shares": 130.2924,
-          "lock_price_usd": 153.5008,
-          "price_usd": 132.6722,
-          "value_usd": 17286.19,
-          "cost_usd": 20000.0,
-          "gain_usd": -2713.81,
-          "return_pct": -13.57
-        },
-        {
-          "bucket": "Banking",
-          "company": "KB Financial Group",
-          "ticker": "105560.KS",
-          "currency": "KRW",
-          "shares": 84.9241,
-          "lock_price_usd": 117.7522,
-          "price_usd": 106.7211,
-          "value_usd": 9063.19,
-          "cost_usd": 10000.0,
-          "gain_usd": -936.81,
-          "return_pct": -9.37
-        },
-        {
-          "bucket": "Wildcard",
-          "company": "Hanwha Aerospace",
-          "ticker": "012450.KS",
-          "currency": "KRW",
-          "shares": 16.3047,
-          "lock_price_usd": 613.3211,
-          "price_usd": 554.9199,
-          "value_usd": 9047.79,
-          "cost_usd": 10000.0,
-          "gain_usd": -952.21,
-          "return_pct": -9.52
-        }
-      ],
-      "history": [
-        {
-          "t": "2026-07-27",
-          "value_usd": 100092.19,
-          "return_pct": 0.09,
-          "pre": false
-        },
-        {
-          "t": "2026-07-28",
-          "value_usd": 91251.31,
-          "return_pct": -8.75,
-          "pre": false
-        },
-        {
-          "t": "2026-07-29",
-          "value_usd": 87470.89,
-          "return_pct": -12.53,
-          "pre": false
-        },
-        {
-          "t": "2026-07-30",
-          "value_usd": 89093.66,
-          "return_pct": -10.91,
-          "pre": false
-        },
-        {
-          "t": "2026-07-31",
-          "value_usd": 97278.94,
-          "return_pct": -2.72,
-          "pre": false
-        },
-        {
-          "t": "2026-08-03",
-          "value_usd": 95715.33,
-          "return_pct": -4.28,
-          "pre": false
-        },
-        {
-          "t": "2026-08-04",
-          "value_usd": 98147.34,
-          "return_pct": -1.85,
-          "pre": false
-        },
-        {
-          "t": "2026-08-05",
-          "value_usd": 100620.44,
-          "return_pct": 0.62,
-          "pre": false
-        },
-        {
-          "t": "2026-08-06",
-          "value_usd": 102767.68,
-          "return_pct": 2.77,
-          "pre": false
-        },
-        {
-          "t": "2026-08-07",
-          "value_usd": 101188.64,
-          "return_pct": 1.19,
-          "pre": false
-        },
-        {
-          "t": "2026-08-10",
-          "value_usd": 104399.58,
-          "return_pct": 4.4,
-          "pre": false
-        },
-        {
-          "t": "2026-08-11",
-          "value_usd": 103885.17,
-          "return_pct": 3.89,
-          "pre": false
-        },
-        {
-          "t": "2026-08-12",
-          "value_usd": 105294.41,
-          "return_pct": 5.29,
-          "pre": false
-        },
-        {
-          "t": "2026-08-13",
-          "value_usd": 105476.95,
-          "return_pct": 5.48,
-          "pre": false
-        },
-        {
-          "t": "2026-08-14",
-          "value_usd": 105360.35,
-          "return_pct": 5.36,
-          "pre": false
-        },
-        {
-          "t": "2026-08-18",
-          "value_usd": 104343.37,
-          "return_pct": 4.34,
-          "pre": false
-        },
-        {
-          "t": "2026-08-19",
-          "value_usd": 102150.38,
-          "return_pct": 2.15,
-          "pre": false
-        },
-        {
-          "t": "2026-08-20",
-          "value_usd": 106061.07,
-          "return_pct": 6.06,
-          "pre": false
-        },
-        {
-          "t": "2026-08-21",
-          "value_usd": 105668.83,
-          "return_pct": 5.67,
-          "pre": false
-        },
-        {
-          "t": "2026-08-24",
-          "value_usd": 107244.22,
-          "return_pct": 7.24,
-          "pre": false
-        },
-        {
-          "t": "2026-08-25",
-          "value_usd": 109543.75,
-          "return_pct": 9.54,
-          "pre": false
-        },
-        {
-          "t": "2026-08-26",
-          "value_usd": 110342.77,
-          "return_pct": 10.34,
-          "pre": false
-        },
-        {
-          "t": "2026-08-27",
-          "value_usd": 111243.1,
-          "return_pct": 11.24,
-          "pre": false
-        },
-        {
-          "t": "2026-08-28",
-          "value_usd": 110170.82,
-          "return_pct": 10.17,
-          "pre": false
-        },
-        {
-          "t": "2026-08-31",
-          "value_usd": 108503.18,
-          "return_pct": 8.5,
-          "pre": false
-        },
-        {
-          "t": "2026-09-01",
-          "value_usd": 107034.64,
-          "return_pct": 7.03,
-          "pre": false
-        },
-        {
-          "t": "2026-09-02",
-          "value_usd": 105144.83,
-          "return_pct": 5.14,
-          "pre": false
-        },
-        {
-          "t": "2026-09-03",
-          "value_usd": 107063.4,
-          "return_pct": 7.06,
-          "pre": false
-        },
-        {
-          "t": "2026-09-04",
-          "value_usd": 107277.35,
-          "return_pct": 7.28,
-          "pre": false
-        },
-        {
-          "t": "2026-09-07",
-          "value_usd": 110147.75,
-          "return_pct": 10.15,
-          "pre": false
-        },
-        {
-          "t": "2026-09-08",
-          "value_usd": 110818.37,
-          "return_pct": 10.82,
-          "pre": false
-        },
-        {
-          "t": "2026-09-09",
-          "value_usd": 110343.05,
-          "return_pct": 10.34,
-          "pre": false
-        },
-        {
-          "t": "2026-09-10",
-          "value_usd": 108949.34,
-          "return_pct": 8.95,
-          "pre": false
-        },
-        {
-          "t": "2026-09-11",
-          "value_usd": 108012.42,
-          "return_pct": 8.01,
-          "pre": false
-        },
-        {
-          "t": "2026-09-14",
-          "value_usd": 107459.94,
-          "return_pct": 7.46,
-          "pre": false
-        },
-        {
-          "t": "2026-09-15",
-          "value_usd": 103629.05,
-          "return_pct": 3.63,
-          "pre": false
-        },
-        {
-          "t": "2026-09-16",
-          "value_usd": 102348.34,
-          "return_pct": 2.35,
-          "pre": false
-        },
-        {
-          "t": "2026-09-17",
-          "value_usd": 102152.36,
-          "return_pct": 2.15,
-          "pre": false
-        },
-        {
-          "t": "2026-09-18",
-          "value_usd": 102276.46,
-          "return_pct": 2.28,
-          "pre": false
-        },
-        {
-          "t": "2026-09-21",
-          "value_usd": 103550.17,
-          "return_pct": 3.55,
-          "pre": false
-        },
-        {
-          "t": "2026-09-22",
-          "value_usd": 104445.68,
-          "return_pct": 4.45,
-          "pre": false
-        },
-        {
-          "t": "2026-09-23",
-          "value_usd": 103507.46,
-          "return_pct": 3.51,
-          "pre": false
-        },
-        {
-          "t": "2026-09-28",
-          "value_usd": 103097.25,
-          "return_pct": 3.1,
-          "pre": false
-        },
-        {
-          "t": "2026-09-29",
-          "value_usd": 102222.78,
-          "return_pct": 2.22,
-          "pre": false
-        },
-        {
-          "t": "2026-09-30",
-          "value_usd": 100885.43,
-          "return_pct": 0.89,
-          "pre": false
-        },
-        {
-          "t": "2026-10-01",
-          "value_usd": 101452.17,
-          "return_pct": 1.45,
-          "pre": false
-        },
-        {
-          "t": "2026-10-02",
-          "value_usd": 102079.55,
-          "return_pct": 2.08,
-          "pre": false
-        },
-        {
-          "t": "2026-10-06",
-          "value_usd": 103628.69,
-          "return_pct": 3.63,
-          "pre": false
-        },
-        {
-          "t": "2026-10-07",
-          "value_usd": 102701.73,
-          "return_pct": 2.7,
-          "pre": false
-        },
-        {
-          "t": "2026-10-08",
-          "value_usd": 98990.27,
-          "return_pct": -1.01,
-          "pre": false
-        },
-        {
-          "t": "2026-10-12",
-          "value_usd": 96729.33,
-          "return_pct": -3.27,
-          "pre": false
-        },
-        {
-          "t": "2026-10-13",
-          "value_usd": 95397.14,
-          "return_pct": -4.6,
-          "pre": false
-        },
-        {
-          "t": "2026-10-14",
-          "value_usd": 94976.44,
-          "return_pct": -5.02,
-          "pre": false
-        },
-        {
-          "t": "2026-10-15",
-          "value_usd": 91169.91,
-          "return_pct": -8.83,
-          "pre": false
-        },
-        {
-          "t": "2026-10-16",
-          "value_usd": 94027.85,
-          "return_pct": -5.97,
-          "pre": false
-        },
-        {
-          "t": "2026-10-19",
-          "value_usd": 97985.67,
-          "return_pct": -2.01,
-          "pre": false
-        },
-        {
-          "t": "2026-10-20",
-          "value_usd": 93726.27,
-          "return_pct": -6.27,
-          "pre": false
-        },
-        {
-          "t": "2026-10-21",
-          "value_usd": 94985.23,
-          "return_pct": -5.01,
-          "pre": false
-        },
-        {
-          "t": "2026-10-22",
-          "value_usd": 92919.3,
-          "return_pct": -7.08,
-          "pre": false
-        },
-        {
-          "t": "2026-10-23",
-          "value_usd": 91484.31,
-          "return_pct": -8.52,
-          "pre": false
-        },
-        {
-          "t": "2026-10-26",
-          "value_usd": 89962.58,
-          "return_pct": -10.04,
-          "pre": false
-        },
-        {
-          "t": "2026-10-27",
-          "value_usd": 90348.99,
-          "return_pct": -9.65,
-          "pre": false
-        },
-        {
-          "t": "2026-10-28",
-          "value_usd": 93695.29,
-          "return_pct": -6.3,
-          "pre": false
-        },
-        {
-          "t": "2026-10-29",
-          "value_usd": 90277.48,
-          "return_pct": -9.72,
-          "pre": false
-        },
-        {
-          "t": "2026-10-30",
-          "value_usd": 89012.08,
-          "return_pct": -10.99,
-          "pre": false
-        },
-        {
-          "t": "2026-11-02",
-          "value_usd": 90804.3,
-          "return_pct": -9.2,
-          "pre": false
-        },
-        {
-          "t": "2026-11-03",
-          "value_usd": 88378.64,
-          "return_pct": -11.62,
-          "pre": false
-        },
-        {
-          "t": "2026-11-04",
-          "value_usd": 87895.31,
-          "return_pct": -12.1,
-          "pre": false
-        },
-        {
-          "t": "2026-11-05",
-          "value_usd": 90065.23,
-          "return_pct": -9.93,
-          "pre": false
-        },
-        {
-          "t": "2026-11-06",
-          "value_usd": 85863.04,
-          "return_pct": -14.14,
-          "pre": false
-        },
-        {
-          "t": "2026-11-09",
-          "value_usd": 84142.42,
-          "return_pct": -15.86,
-          "pre": false
-        },
-        {
-          "t": "2026-11-10",
-          "value_usd": 87572.32,
-          "return_pct": -12.43,
-          "pre": false
-        },
-        {
-          "t": "2026-11-11",
-          "value_usd": 87664.52,
-          "return_pct": -12.34,
-          "pre": false
-        },
-        {
-          "t": "2026-11-12",
-          "value_usd": 88580.65,
-          "return_pct": -11.42,
-          "pre": false
-        },
-        {
-          "t": "2026-11-13",
-          "value_usd": 86281.34,
-          "return_pct": -13.72,
-          "pre": false
-        },
-        {
-          "t": "2026-11-16",
-          "value_usd": 85337.91,
-          "return_pct": -14.66,
-          "pre": false
-        },
-        {
-          "t": "2026-11-17",
-          "value_usd": 81721.29,
-          "return_pct": -18.28,
-          "pre": false
-        },
-        {
-          "t": "2026-11-18",
-          "value_usd": 83161.34,
-          "return_pct": -16.84,
-          "pre": false
-        },
-        {
-          "t": "2026-11-19",
-          "value_usd": 85453.99,
-          "return_pct": -14.55,
-          "pre": false
-        },
-        {
-          "t": "2026-11-20",
-          "value_usd": 82242.97,
-          "return_pct": -17.76,
-          "pre": false
-        },
-        {
-          "t": "2026-11-23",
-          "value_usd": 78338.85,
-          "return_pct": -21.66,
-          "pre": false
-        },
-        {
-          "t": "2026-11-24",
-          "value_usd": 81691.97,
-          "return_pct": -18.31,
-          "pre": false
-        },
-        {
-          "t": "2026-11-25",
-          "value_usd": 80399.32,
-          "return_pct": -19.6,
-          "pre": false
-        },
-        {
-          "t": "2026-11-26",
-          "value_usd": 81195.28,
-          "return_pct": -18.8,
-          "pre": false
-        },
-        {
-          "t": "2026-11-27",
-          "value_usd": 83846.54,
-          "return_pct": -16.15,
-          "pre": false
-        },
-        {
-          "t": "2026-11-30",
-          "value_usd": 86816.23,
-          "return_pct": -13.18,
-          "pre": false
-        },
-        {
-          "t": "2026-12-01",
-          "value_usd": 87369.15,
-          "return_pct": -12.63,
-          "pre": false
-        },
-        {
-          "t": "2026-12-02",
-          "value_usd": 86886.81,
-          "return_pct": -13.11,
-          "pre": false
-        },
-        {
-          "t": "2026-12-03",
-          "value_usd": 89370.46,
-          "return_pct": -10.63,
-          "pre": false
-        },
-        {
-          "t": "2026-12-04",
-          "value_usd": 87691.39,
-          "return_pct": -12.31,
-          "pre": false
-        },
-        {
-          "t": "2026-12-07",
-          "value_usd": 89543.67,
-          "return_pct": -10.46,
-          "pre": false
-        },
-        {
-          "t": "2026-12-08",
-          "value_usd": 90721.14,
-          "return_pct": -9.28,
-          "pre": false
-        },
-        {
-          "t": "2026-12-09",
-          "value_usd": 89920.67,
-          "return_pct": -10.08,
-          "pre": false
-        },
-        {
-          "t": "2026-12-10",
-          "value_usd": 90978.68,
-          "return_pct": -9.02,
-          "pre": false
-        },
-        {
-          "t": "2026-12-11",
-          "value_usd": 87211.88,
-          "return_pct": -12.79,
-          "pre": false
-        },
-        {
-          "t": "2026-12-14",
-          "value_usd": 90119.78,
-          "return_pct": -9.88,
-          "pre": false
-        },
-        {
-          "t": "2026-12-15",
-          "value_usd": 88712.41,
-          "return_pct": -11.29,
-          "pre": false
-        },
-        {
-          "t": "2026-12-16",
-          "value_usd": 85874.36,
-          "return_pct": -14.13,
-          "pre": false
-        },
-        {
-          "t": "2026-12-17",
-          "value_usd": 85057.12,
-          "return_pct": -14.94,
-          "pre": false
-        },
-        {
-          "t": "2026-12-18",
-          "value_usd": 84845.23,
-          "return_pct": -15.15,
-          "pre": false
-        },
-        {
-          "t": "2026-12-21",
-          "value_usd": 86919.01,
-          "return_pct": -13.08,
-          "pre": false
-        },
-        {
-          "t": "2026-12-22",
-          "value_usd": 87528.05,
-          "return_pct": -12.47,
-          "pre": false
-        },
-        {
-          "t": "2026-12-23",
-          "value_usd": 90244.52,
-          "return_pct": -9.76,
-          "pre": false
-        },
-        {
-          "t": "2026-12-23T23:58:17+00:00",
-          "value_usd": 90244.52,
-          "return_pct": -9.76,
-          "pre": false
-        }
-      ]
-    },
     {
       "code": "SA",
       "name": "Saudi Arabia",
       "exchange": "Tadawul",
       "start_date": "2026-07-27",
-      "value_usd": 90165.4,
+      "value_usd": 90196.66,
       "cost_usd": 100000,
-      "gain_usd": -9834.6,
-      "return_pct": -9.83,
+      "gain_usd": -9803.34,
+      "return_pct": -9.8,
       "holdings": [
         {
           "bucket": "Tech",
@@ -739,11 +23,11 @@
           "currency": "SAR",
           "shares": 108.3678,
           "lock_price_usd": 184.5567,
-          "price_usd": 167.3997,
-          "value_usd": 18140.73,
+          "price_usd": 167.4577,
+          "value_usd": 18147.02,
           "cost_usd": 20000.0,
-          "gain_usd": -1859.27,
-          "return_pct": -9.3
+          "gain_usd": -1852.98,
+          "return_pct": -9.26
         },
         {
           "bucket": "Boring",
@@ -752,11 +36,11 @@
           "currency": "SAR",
           "shares": 1677.2987,
           "lock_price_usd": 11.9239,
-          "price_usd": 10.9236,
-          "value_usd": 18322.19,
+          "price_usd": 10.9274,
+          "value_usd": 18328.54,
           "cost_usd": 20000.0,
-          "gain_usd": -1677.81,
-          "return_pct": -8.39
+          "gain_usd": -1671.46,
+          "return_pct": -8.36
         },
         {
           "bucket": "Commodity",
@@ -765,11 +49,11 @@
           "currency": "SAR",
           "shares": 2735.7147,
           "lock_price_usd": 7.3107,
-          "price_usd": 7.0105,
-          "value_usd": 19178.81,
+          "price_usd": 7.013,
+          "value_usd": 19185.46,
           "cost_usd": 20000.0,
-          "gain_usd": -821.19,
-          "return_pct": -4.11
+          "gain_usd": -814.54,
+          "return_pct": -4.07
         },
         {
           "bucket": "Consumer",
@@ -778,11 +62,11 @@
           "currency": "SAR",
           "shares": 1576.8354,
           "lock_price_usd": 12.6836,
-          "price_usd": 10.8383,
-          "value_usd": 17090.26,
+          "price_usd": 10.8421,
+          "value_usd": 17096.19,
           "cost_usd": 20000.0,
-          "gain_usd": -2909.74,
-          "return_pct": -14.55
+          "gain_usd": -2903.81,
+          "return_pct": -14.52
         },
         {
           "bucket": "Banking",
@@ -791,11 +75,11 @@
           "currency": "SAR",
           "shares": 565.0123,
           "lock_price_usd": 17.6987,
-          "price_usd": 15.7137,
-          "value_usd": 8878.44,
+          "price_usd": 15.7192,
+          "value_usd": 8881.52,
           "cost_usd": 10000.0,
-          "gain_usd": -1121.56,
-          "return_pct": -11.22
+          "gain_usd": -1118.48,
+          "return_pct": -11.18
         },
         {
           "bucket": "Wildcard",
@@ -804,11 +88,11 @@
           "currency": "SAR",
           "shares": 189.1218,
           "lock_price_usd": 52.876,
-          "price_usd": 45.2352,
-          "value_usd": 8554.97,
+          "price_usd": 45.2509,
+          "value_usd": 8557.93,
           "cost_usd": 10000.0,
-          "gain_usd": -1445.03,
-          "return_pct": -14.45
+          "gain_usd": -1442.07,
+          "return_pct": -14.42
         }
       ],
       "history": [
@@ -1443,9 +727,731 @@
           "pre": false
         },
         {
-          "t": "2026-12-23T23:58:17+00:00",
-          "value_usd": 90165.4,
-          "return_pct": -9.83,
+          "t": "2026-12-24T05:50:53+00:00",
+          "value_usd": 90196.66,
+          "return_pct": -9.8,
+          "pre": false
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "name": "Korea",
+      "exchange": "KRX",
+      "start_date": "2026-07-27",
+      "value_usd": 89208.45,
+      "cost_usd": 100000,
+      "gain_usd": -10791.55,
+      "return_pct": -10.79,
+      "holdings": [
+        {
+          "bucket": "Tech",
+          "company": "Samsung Electronics",
+          "ticker": "005930.KS",
+          "currency": "KRW",
+          "shares": 115.4165,
+          "lock_price_usd": 173.2854,
+          "price_usd": 138.2789,
+          "value_usd": 15959.67,
+          "cost_usd": 20000.0,
+          "gain_usd": -4040.33,
+          "return_pct": -20.2
+        },
+        {
+          "bucket": "Boring",
+          "company": "Korea Electric (KEPCO)",
+          "ticker": "015760.KS",
+          "currency": "KRW",
+          "shares": 809.8288,
+          "lock_price_usd": 24.6966,
+          "price_usd": 20.5732,
+          "value_usd": 16660.77,
+          "cost_usd": 20000.0,
+          "gain_usd": -3339.23,
+          "return_pct": -16.7
+        },
+        {
+          "bucket": "Commodity",
+          "company": "Korea Zinc",
+          "ticker": "010130.KS",
+          "currency": "KRW",
+          "shares": 28.4896,
+          "lock_price_usd": 702.0105,
+          "price_usd": 738.9864,
+          "value_usd": 21053.43,
+          "cost_usd": 20000.0,
+          "gain_usd": 1053.43,
+          "return_pct": 5.27
+        },
+        {
+          "bucket": "Consumer",
+          "company": "HYBE",
+          "ticker": "352820.KS",
+          "currency": "KRW",
+          "shares": 130.2924,
+          "lock_price_usd": 153.5008,
+          "price_usd": 132.8826,
+          "value_usd": 17313.61,
+          "cost_usd": 20000.0,
+          "gain_usd": -2686.39,
+          "return_pct": -13.43
+        },
+        {
+          "bucket": "Banking",
+          "company": "KB Financial Group",
+          "ticker": "105560.KS",
+          "currency": "KRW",
+          "shares": 84.9241,
+          "lock_price_usd": 117.7522,
+          "price_usd": 108.0749,
+          "value_usd": 9178.16,
+          "cost_usd": 10000.0,
+          "gain_usd": -821.84,
+          "return_pct": -8.22
+        },
+        {
+          "bucket": "Wildcard",
+          "company": "Hanwha Aerospace",
+          "ticker": "012450.KS",
+          "currency": "KRW",
+          "shares": 16.3047,
+          "lock_price_usd": 613.3211,
+          "price_usd": 554.6145,
+          "value_usd": 9042.81,
+          "cost_usd": 10000.0,
+          "gain_usd": -957.19,
+          "return_pct": -9.57
+        }
+      ],
+      "history": [
+        {
+          "t": "2026-07-27",
+          "value_usd": 100092.19,
+          "return_pct": 0.09,
+          "pre": false
+        },
+        {
+          "t": "2026-07-28",
+          "value_usd": 91251.31,
+          "return_pct": -8.75,
+          "pre": false
+        },
+        {
+          "t": "2026-07-29",
+          "value_usd": 87470.89,
+          "return_pct": -12.53,
+          "pre": false
+        },
+        {
+          "t": "2026-07-30",
+          "value_usd": 89093.66,
+          "return_pct": -10.91,
+          "pre": false
+        },
+        {
+          "t": "2026-07-31",
+          "value_usd": 97278.94,
+          "return_pct": -2.72,
+          "pre": false
+        },
+        {
+          "t": "2026-08-03",
+          "value_usd": 95715.33,
+          "return_pct": -4.28,
+          "pre": false
+        },
+        {
+          "t": "2026-08-04",
+          "value_usd": 98147.34,
+          "return_pct": -1.85,
+          "pre": false
+        },
+        {
+          "t": "2026-08-05",
+          "value_usd": 100620.44,
+          "return_pct": 0.62,
+          "pre": false
+        },
+        {
+          "t": "2026-08-06",
+          "value_usd": 102767.68,
+          "return_pct": 2.77,
+          "pre": false
+        },
+        {
+          "t": "2026-08-07",
+          "value_usd": 101188.64,
+          "return_pct": 1.19,
+          "pre": false
+        },
+        {
+          "t": "2026-08-10",
+          "value_usd": 104399.58,
+          "return_pct": 4.4,
+          "pre": false
+        },
+        {
+          "t": "2026-08-11",
+          "value_usd": 103885.17,
+          "return_pct": 3.89,
+          "pre": false
+        },
+        {
+          "t": "2026-08-12",
+          "value_usd": 105294.41,
+          "return_pct": 5.29,
+          "pre": false
+        },
+        {
+          "t": "2026-08-13",
+          "value_usd": 105476.95,
+          "return_pct": 5.48,
+          "pre": false
+        },
+        {
+          "t": "2026-08-14",
+          "value_usd": 105360.35,
+          "return_pct": 5.36,
+          "pre": false
+        },
+        {
+          "t": "2026-08-18",
+          "value_usd": 104343.37,
+          "return_pct": 4.34,
+          "pre": false
+        },
+        {
+          "t": "2026-08-19",
+          "value_usd": 102150.38,
+          "return_pct": 2.15,
+          "pre": false
+        },
+        {
+          "t": "2026-08-20",
+          "value_usd": 106061.07,
+          "return_pct": 6.06,
+          "pre": false
+        },
+        {
+          "t": "2026-08-21",
+          "value_usd": 105668.83,
+          "return_pct": 5.67,
+          "pre": false
+        },
+        {
+          "t": "2026-08-24",
+          "value_usd": 107244.22,
+          "return_pct": 7.24,
+          "pre": false
+        },
+        {
+          "t": "2026-08-25",
+          "value_usd": 109543.75,
+          "return_pct": 9.54,
+          "pre": false
+        },
+        {
+          "t": "2026-08-26",
+          "value_usd": 110342.77,
+          "return_pct": 10.34,
+          "pre": false
+        },
+        {
+          "t": "2026-08-27",
+          "value_usd": 111243.1,
+          "return_pct": 11.24,
+          "pre": false
+        },
+        {
+          "t": "2026-08-28",
+          "value_usd": 110170.82,
+          "return_pct": 10.17,
+          "pre": false
+        },
+        {
+          "t": "2026-08-31",
+          "value_usd": 108503.18,
+          "return_pct": 8.5,
+          "pre": false
+        },
+        {
+          "t": "2026-09-01",
+          "value_usd": 107034.64,
+          "return_pct": 7.03,
+          "pre": false
+        },
+        {
+          "t": "2026-09-02",
+          "value_usd": 105144.83,
+          "return_pct": 5.14,
+          "pre": false
+        },
+        {
+          "t": "2026-09-03",
+          "value_usd": 107063.4,
+          "return_pct": 7.06,
+          "pre": false
+        },
+        {
+          "t": "2026-09-04",
+          "value_usd": 107277.35,
+          "return_pct": 7.28,
+          "pre": false
+        },
+        {
+          "t": "2026-09-07",
+          "value_usd": 110147.75,
+          "return_pct": 10.15,
+          "pre": false
+        },
+        {
+          "t": "2026-09-08",
+          "value_usd": 110818.37,
+          "return_pct": 10.82,
+          "pre": false
+        },
+        {
+          "t": "2026-09-09",
+          "value_usd": 110343.05,
+          "return_pct": 10.34,
+          "pre": false
+        },
+        {
+          "t": "2026-09-10",
+          "value_usd": 108949.34,
+          "return_pct": 8.95,
+          "pre": false
+        },
+        {
+          "t": "2026-09-11",
+          "value_usd": 108012.42,
+          "return_pct": 8.01,
+          "pre": false
+        },
+        {
+          "t": "2026-09-14",
+          "value_usd": 107459.94,
+          "return_pct": 7.46,
+          "pre": false
+        },
+        {
+          "t": "2026-09-15",
+          "value_usd": 103629.05,
+          "return_pct": 3.63,
+          "pre": false
+        },
+        {
+          "t": "2026-09-16",
+          "value_usd": 102348.34,
+          "return_pct": 2.35,
+          "pre": false
+        },
+        {
+          "t": "2026-09-17",
+          "value_usd": 102152.36,
+          "return_pct": 2.15,
+          "pre": false
+        },
+        {
+          "t": "2026-09-18",
+          "value_usd": 102276.46,
+          "return_pct": 2.28,
+          "pre": false
+        },
+        {
+          "t": "2026-09-21",
+          "value_usd": 103550.17,
+          "return_pct": 3.55,
+          "pre": false
+        },
+        {
+          "t": "2026-09-22",
+          "value_usd": 104445.68,
+          "return_pct": 4.45,
+          "pre": false
+        },
+        {
+          "t": "2026-09-23",
+          "value_usd": 103507.46,
+          "return_pct": 3.51,
+          "pre": false
+        },
+        {
+          "t": "2026-09-28",
+          "value_usd": 103097.25,
+          "return_pct": 3.1,
+          "pre": false
+        },
+        {
+          "t": "2026-09-29",
+          "value_usd": 102222.78,
+          "return_pct": 2.22,
+          "pre": false
+        },
+        {
+          "t": "2026-09-30",
+          "value_usd": 100885.43,
+          "return_pct": 0.89,
+          "pre": false
+        },
+        {
+          "t": "2026-10-01",
+          "value_usd": 101452.17,
+          "return_pct": 1.45,
+          "pre": false
+        },
+        {
+          "t": "2026-10-02",
+          "value_usd": 102079.55,
+          "return_pct": 2.08,
+          "pre": false
+        },
+        {
+          "t": "2026-10-06",
+          "value_usd": 103628.69,
+          "return_pct": 3.63,
+          "pre": false
+        },
+        {
+          "t": "2026-10-07",
+          "value_usd": 102701.73,
+          "return_pct": 2.7,
+          "pre": false
+        },
+        {
+          "t": "2026-10-08",
+          "value_usd": 98990.27,
+          "return_pct": -1.01,
+          "pre": false
+        },
+        {
+          "t": "2026-10-12",
+          "value_usd": 96729.33,
+          "return_pct": -3.27,
+          "pre": false
+        },
+        {
+          "t": "2026-10-13",
+          "value_usd": 95397.14,
+          "return_pct": -4.6,
+          "pre": false
+        },
+        {
+          "t": "2026-10-14",
+          "value_usd": 94976.44,
+          "return_pct": -5.02,
+          "pre": false
+        },
+        {
+          "t": "2026-10-15",
+          "value_usd": 91169.91,
+          "return_pct": -8.83,
+          "pre": false
+        },
+        {
+          "t": "2026-10-16",
+          "value_usd": 94027.85,
+          "return_pct": -5.97,
+          "pre": false
+        },
+        {
+          "t": "2026-10-19",
+          "value_usd": 97985.67,
+          "return_pct": -2.01,
+          "pre": false
+        },
+        {
+          "t": "2026-10-20",
+          "value_usd": 93726.27,
+          "return_pct": -6.27,
+          "pre": false
+        },
+        {
+          "t": "2026-10-21",
+          "value_usd": 94985.23,
+          "return_pct": -5.01,
+          "pre": false
+        },
+        {
+          "t": "2026-10-22",
+          "value_usd": 92919.3,
+          "return_pct": -7.08,
+          "pre": false
+        },
+        {
+          "t": "2026-10-23",
+          "value_usd": 91484.31,
+          "return_pct": -8.52,
+          "pre": false
+        },
+        {
+          "t": "2026-10-26",
+          "value_usd": 89962.58,
+          "return_pct": -10.04,
+          "pre": false
+        },
+        {
+          "t": "2026-10-27",
+          "value_usd": 90348.99,
+          "return_pct": -9.65,
+          "pre": false
+        },
+        {
+          "t": "2026-10-28",
+          "value_usd": 93695.29,
+          "return_pct": -6.3,
+          "pre": false
+        },
+        {
+          "t": "2026-10-29",
+          "value_usd": 90277.48,
+          "return_pct": -9.72,
+          "pre": false
+        },
+        {
+          "t": "2026-10-30",
+          "value_usd": 89012.08,
+          "return_pct": -10.99,
+          "pre": false
+        },
+        {
+          "t": "2026-11-02",
+          "value_usd": 90804.3,
+          "return_pct": -9.2,
+          "pre": false
+        },
+        {
+          "t": "2026-11-03",
+          "value_usd": 88378.64,
+          "return_pct": -11.62,
+          "pre": false
+        },
+        {
+          "t": "2026-11-04",
+          "value_usd": 87895.31,
+          "return_pct": -12.1,
+          "pre": false
+        },
+        {
+          "t": "2026-11-05",
+          "value_usd": 90065.23,
+          "return_pct": -9.93,
+          "pre": false
+        },
+        {
+          "t": "2026-11-06",
+          "value_usd": 85863.04,
+          "return_pct": -14.14,
+          "pre": false
+        },
+        {
+          "t": "2026-11-09",
+          "value_usd": 84142.42,
+          "return_pct": -15.86,
+          "pre": false
+        },
+        {
+          "t": "2026-11-10",
+          "value_usd": 87572.32,
+          "return_pct": -12.43,
+          "pre": false
+        },
+        {
+          "t": "2026-11-11",
+          "value_usd": 87664.52,
+          "return_pct": -12.34,
+          "pre": false
+        },
+        {
+          "t": "2026-11-12",
+          "value_usd": 88580.65,
+          "return_pct": -11.42,
+          "pre": false
+        },
+        {
+          "t": "2026-11-13",
+          "value_usd": 86281.34,
+          "return_pct": -13.72,
+          "pre": false
+        },
+        {
+          "t": "2026-11-16",
+          "value_usd": 85337.91,
+          "return_pct": -14.66,
+          "pre": false
+        },
+        {
+          "t": "2026-11-17",
+          "value_usd": 81721.29,
+          "return_pct": -18.28,
+          "pre": false
+        },
+        {
+          "t": "2026-11-18",
+          "value_usd": 83161.34,
+          "return_pct": -16.84,
+          "pre": false
+        },
+        {
+          "t": "2026-11-19",
+          "value_usd": 85453.99,
+          "return_pct": -14.55,
+          "pre": false
+        },
+        {
+          "t": "2026-11-20",
+          "value_usd": 82242.97,
+          "return_pct": -17.76,
+          "pre": false
+        },
+        {
+          "t": "2026-11-23",
+          "value_usd": 78338.85,
+          "return_pct": -21.66,
+          "pre": false
+        },
+        {
+          "t": "2026-11-24",
+          "value_usd": 81691.97,
+          "return_pct": -18.31,
+          "pre": false
+        },
+        {
+          "t": "2026-11-25",
+          "value_usd": 80399.32,
+          "return_pct": -19.6,
+          "pre": false
+        },
+        {
+          "t": "2026-11-26",
+          "value_usd": 81195.28,
+          "return_pct": -18.8,
+          "pre": false
+        },
+        {
+          "t": "2026-11-27",
+          "value_usd": 83846.54,
+          "return_pct": -16.15,
+          "pre": false
+        },
+        {
+          "t": "2026-11-30",
+          "value_usd": 86816.23,
+          "return_pct": -13.18,
+          "pre": false
+        },
+        {
+          "t": "2026-12-01",
+          "value_usd": 87369.15,
+          "return_pct": -12.63,
+          "pre": false
+        },
+        {
+          "t": "2026-12-02",
+          "value_usd": 86886.81,
+          "return_pct": -13.11,
+          "pre": false
+        },
+        {
+          "t": "2026-12-03",
+          "value_usd": 89370.46,
+          "return_pct": -10.63,
+          "pre": false
+        },
+        {
+          "t": "2026-12-04",
+          "value_usd": 87691.39,
+          "return_pct": -12.31,
+          "pre": false
+        },
+        {
+          "t": "2026-12-07",
+          "value_usd": 89543.67,
+          "return_pct": -10.46,
+          "pre": false
+        },
+        {
+          "t": "2026-12-08",
+          "value_usd": 90721.14,
+          "return_pct": -9.28,
+          "pre": false
+        },
+        {
+          "t": "2026-12-09",
+          "value_usd": 89920.67,
+          "return_pct": -10.08,
+          "pre": false
+        },
+        {
+          "t": "2026-12-10",
+          "value_usd": 90978.68,
+          "return_pct": -9.02,
+          "pre": false
+        },
+        {
+          "t": "2026-12-11",
+          "value_usd": 87211.88,
+          "return_pct": -12.79,
+          "pre": false
+        },
+        {
+          "t": "2026-12-14",
+          "value_usd": 90119.78,
+          "return_pct": -9.88,
+          "pre": false
+        },
+        {
+          "t": "2026-12-15",
+          "value_usd": 88712.41,
+          "return_pct": -11.29,
+          "pre": false
+        },
+        {
+          "t": "2026-12-16",
+          "value_usd": 85874.36,
+          "return_pct": -14.13,
+          "pre": false
+        },
+        {
+          "t": "2026-12-17",
+          "value_usd": 85057.12,
+          "return_pct": -14.94,
+          "pre": false
+        },
+        {
+          "t": "2026-12-18",
+          "value_usd": 84845.23,
+          "return_pct": -15.15,
+          "pre": false
+        },
+        {
+          "t": "2026-12-21",
+          "value_usd": 86919.01,
+          "return_pct": -13.08,
+          "pre": false
+        },
+        {
+          "t": "2026-12-22",
+          "value_usd": 87528.05,
+          "return_pct": -12.47,
+          "pre": false
+        },
+        {
+          "t": "2026-12-23",
+          "value_usd": 90298.55,
+          "return_pct": -9.7,
+          "pre": false
+        },
+        {
+          "t": "2026-12-24",
+          "value_usd": 89208.45,
+          "return_pct": -10.79,
+          "pre": false
+        },
+        {
+          "t": "2026-12-24T05:50:53+00:00",
+          "value_usd": 89208.45,
+          "return_pct": -10.79,
           "pre": false
         }
       ]
