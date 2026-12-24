@@ -3,7 +3,7 @@
   "start_date": "2026-07-27",
   "starting_capital": 100000,
   "locked_at_utc": "2026-07-27T21:14:51+00:00",
-  "updated_at_utc": "2026-12-24T13:22:41+00:00",
+  "updated_at_utc": "2026-12-24T19:48:42+00:00",
   "coming_soon": 2,
   "countries": [
     {
@@ -739,7 +739,7 @@
           "pre": false
         },
         {
-          "t": "2026-12-24T13:22:41+00:00",
+          "t": "2026-12-24T19:48:42+00:00",
           "value_usd": 89698.75,
           "return_pct": -10.3,
           "pre": false
@@ -751,10 +751,10 @@
       "name": "Korea",
       "exchange": "KRX",
       "start_date": "2026-07-27",
-      "value_usd": 88817.0,
+      "value_usd": 88838.98,
       "cost_usd": 100000,
-      "gain_usd": -11183.0,
-      "return_pct": -11.18,
+      "gain_usd": -11161.02,
+      "return_pct": -11.16,
       "holdings": [
         {
           "bucket": "Tech",
@@ -763,11 +763,11 @@
           "currency": "KRW",
           "shares": 115.4165,
           "lock_price_usd": 173.2854,
-          "price_usd": 137.7351,
-          "value_usd": 15896.9,
+          "price_usd": 137.7691,
+          "value_usd": 15900.84,
           "cost_usd": 20000.0,
-          "gain_usd": -4103.1,
-          "return_pct": -20.52
+          "gain_usd": -4099.16,
+          "return_pct": -20.5
         },
         {
           "bucket": "Boring",
@@ -776,11 +776,11 @@
           "currency": "KRW",
           "shares": 809.8288,
           "lock_price_usd": 24.6966,
-          "price_usd": 20.4316,
-          "value_usd": 16546.08,
+          "price_usd": 20.4366,
+          "value_usd": 16550.17,
           "cost_usd": 20000.0,
-          "gain_usd": -3453.92,
-          "return_pct": -17.27
+          "gain_usd": -3449.83,
+          "return_pct": -17.25
         },
         {
           "bucket": "Commodity",
@@ -789,11 +789,11 @@
           "currency": "KRW",
           "shares": 28.4896,
           "lock_price_usd": 702.0105,
-          "price_usd": 735.5367,
-          "value_usd": 20955.15,
+          "price_usd": 735.7187,
+          "value_usd": 20960.33,
           "cost_usd": 20000.0,
-          "gain_usd": 955.15,
-          "return_pct": 4.78
+          "gain_usd": 960.33,
+          "return_pct": 4.8
         },
         {
           "bucket": "Consumer",
@@ -802,11 +802,11 @@
           "currency": "KRW",
           "shares": 130.2924,
           "lock_price_usd": 153.5008,
-          "price_usd": 132.5616,
-          "value_usd": 17271.77,
+          "price_usd": 132.5944,
+          "value_usd": 17276.04,
           "cost_usd": 20000.0,
-          "gain_usd": -2728.23,
-          "return_pct": -13.64
+          "gain_usd": -2723.96,
+          "return_pct": -13.62
         },
         {
           "bucket": "Banking",
@@ -815,11 +815,11 @@
           "currency": "KRW",
           "shares": 84.9241,
           "lock_price_usd": 117.7522,
-          "price_usd": 107.5938,
-          "value_usd": 9137.31,
+          "price_usd": 107.6204,
+          "value_usd": 9139.57,
           "cost_usd": 10000.0,
-          "gain_usd": -862.69,
-          "return_pct": -8.63
+          "gain_usd": -860.43,
+          "return_pct": -8.6
         },
         {
           "bucket": "Wildcard",
@@ -828,11 +828,11 @@
           "currency": "KRW",
           "shares": 16.3047,
           "lock_price_usd": 613.3211,
-          "price_usd": 552.5897,
-          "value_usd": 9009.79,
+          "price_usd": 552.7265,
+          "value_usd": 9012.02,
           "cost_usd": 10000.0,
-          "gain_usd": -990.21,
-          "return_pct": -9.9
+          "gain_usd": -987.98,
+          "return_pct": -9.88
         }
       ],
       "history": [
@@ -1455,15 +1455,9 @@
           "pre": false
         },
         {
-          "t": "2026-12-24",
-          "value_usd": 88817.0,
-          "return_pct": -11.18,
-          "pre": false
-        },
-        {
-          "t": "2026-12-24T13:22:41+00:00",
-          "value_usd": 88817.0,
-          "return_pct": -11.18,
+          "t": "2026-12-24T19:48:42+00:00",
+          "value_usd": 88838.98,
+          "return_pct": -11.16,
           "pre": false
         }
       ]
